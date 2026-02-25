@@ -1,0 +1,7 @@
+yt-dlp>=2024.1.0
+google-api-python-client>=2.100.0
+google-auth>=2.22.0
+google-auth-oauthlib>=1.0.0
+groq>=0.4.0
+instaloader>=4.11.0
+requests>=2.31.0
